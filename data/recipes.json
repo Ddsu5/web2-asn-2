@@ -43,5 +43,14 @@
     "cookingTime": 90,
     "createdAt": "2026-12-25T08:27:36.098Z",
     "updatedAt": "2026-12-25T08:35:22.120Z"
+  },
+  {
+    "id": "b9cbdab7-e1f5-4c99-854c-fb466b045726",
+    "name": "Plov",
+    "cuisine": "Uzbek",
+    "difficulty": "medium",
+    "cookingTime": 90,
+    "createdAt": "2026-12-27T14:03:58.801Z",
+    "updatedAt": "2026-12-27T14:03:58.801Z"
   }
 ]
